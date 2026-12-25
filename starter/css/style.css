@@ -18,6 +18,7 @@ h3 {
   color: #1f5f8b;
 }
 
+/* Thanh điều hướng và công cụ mua hàng (Flexbox) */
 .site-header {
   display: flex;
   justify-content: space-between;
