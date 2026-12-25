@@ -21,8 +21,8 @@
         </ul>
       </nav>
       <div class="shop-tools">
+        <!-- Dùng GET cho tìm kiếm vì kết quả cần có URL chia sẻ/lưu lại được, không làm thay đổi dữ liệu máy chủ và không chứa dữ liệu nhạy cảm như POST. -->
         <form action="/tim-kiem" method="get" class="search-form">
-          <!-- Dùng GET cho tìm kiếm vì kết quả cần có URL chia sẻ/lưu lại được, không làm thay đổi dữ liệu máy chủ và không chứa dữ liệu nhạy cảm như POST. -->
           <label for="tu-khoa">Tìm</label>
           <input type="text" id="tu-khoa" name="tu_khoa" placeholder="Ô gấp, Áo mưa" required>
           <button type="submit">Tìm</button>
